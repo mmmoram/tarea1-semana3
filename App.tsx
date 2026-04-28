@@ -1,21 +1,16 @@
 import React from 'react'
-import { StyleSheet, View } from 'react-native';
-import { HomeScreen } from './src/screens/HomeScreen';
-import { DetailScreen } from './src/screens/DetailScreen';
-import { EditScreen } from './src/screens/EditScreen';
+import { NavigationContainer } from '@react-navigation/native';
+import { StackNavigator } from './src/navigation/StackNavigator';
+import { StatusBar } from 'expo-status-bar';
 
 const App = () => {
   return (
-    <View style={styles.container}>
-      <EditScreen/>
-    </View>
+    <NavigationContainer>
+      <StatusBar style='light'/>
+      <StackNavigator/>
+    </NavigationContainer>
   )
 }
 
 export default App;
 
-const styles = StyleSheet.create({
-  container:{
-    flex:1
-  }
-})
