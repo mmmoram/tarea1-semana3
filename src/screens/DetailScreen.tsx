@@ -6,7 +6,7 @@ import { StackScreenProps } from "@react-navigation/stack";
 
 type PropsDetail = StackScreenProps<RootStackParamList, "Detail">;
 
-export const DetailScreen = ({ route }: PropsDetail) => {
+export const DetailScreen = ({ navigation, route }: PropsDetail) => {
   const { student } = route.params;
   //console.log(route.params);
   
@@ -29,14 +29,14 @@ export const DetailScreen = ({ route }: PropsDetail) => {
       <View style={detailStyles.actions}>
         <TouchableOpacity
           style={[detailStyles.btn, detailStyles.btnPrimary]}
-          onPress={() => {}}
+          onPress={() => navigation.navigate('Edit', {student, mode: 'edit'})}
         >
           <Text style={detailStyles.btnPrimaryText}>✏️ Editar</Text>
         </TouchableOpacity>
 
         <TouchableOpacity
           style={[detailStyles.btn, detailStyles.btnSecondary]}
-          onPress={() => {}}
+          onPress={() => navigation.navigate('Edit', {student, mode: 'view'})}
         >
           <Text style={detailStyles.btnSecondaryText}>👁 Solo ver</Text>
         </TouchableOpacity>
