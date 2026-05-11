@@ -13,13 +13,10 @@ export default function AboutScreen() {
           <Text style={editStyles.label}>Integrante 1:</Text>
           <Text style={editStyles.value}>Manuel Marcelo</Text>
         </View>
-        <View style={editStyles.row}>
-          <Text style={editStyles.label}>Integrante 2:</Text>
-          <Text style={editStyles.value}>Miranda</Text>
-        </View>
+      
         <View style={editStyles.row}>
           <Text style={editStyles.label}>Carrera:</Text>
-          <Text style={editStyles.value}>Ing. Sistemas</Text>
+          <Text style={editStyles.value}>Ing. Informatica</Text>
         </View>
         <View style={editStyles.row}>
           <Text style={editStyles.label}>Materia:</Text>

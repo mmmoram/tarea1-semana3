@@ -8,7 +8,6 @@ import DetailScreen from '../screens/DetailScreen';
 import AboutScreen from '../screens/AboutScreen';
 import { CatalogStackParamList, RootTabParamList } from './typesNavigation';
 
-// Aquí es donde le decimos a TypeScript qué nombres son válidos (<...>)
 const Stack = createStackNavigator<CatalogStackParamList>();
 const Tab = createBottomTabNavigator<RootTabParamList>();
 
