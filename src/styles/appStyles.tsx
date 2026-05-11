@@ -20,10 +20,9 @@ export const homeStyles = StyleSheet.create({
     color: '#6B7280',
     marginTop: 4,
   },
-
 });
 
-export const studentCardStyles = StyleSheet.create({
+export const studentCardStyles = StyleSheet.create({ 
   card: {
     backgroundColor: '#fff',
     borderRadius: 16,
@@ -38,7 +37,7 @@ export const studentCardStyles = StyleSheet.create({
     shadowRadius: 8,
     elevation: 3,
   },
-  avatar: {
+  image: {
     fontSize: 42,
     marginRight: 14,
   },
@@ -51,7 +50,7 @@ export const studentCardStyles = StyleSheet.create({
     color: '#111827',
     marginBottom: 2,
   },
-  career: {
+  description: { 
     fontSize: 13,
     color: '#6B7280',
     marginBottom: 6,
@@ -87,7 +86,7 @@ export const detailStyles = StyleSheet.create({
     borderBottomLeftRadius: 32,
     borderBottomRightRadius: 32,
   },
-  avatar: {
+  image: { 
     fontSize: 80,
     marginBottom: 8,
   },
@@ -95,63 +94,39 @@ export const detailStyles = StyleSheet.create({
     fontSize: 24,
     fontWeight: '800',
     color: '#fff',
-  },
-  career: {
-    fontSize: 14,
-    color: '#C7D2FE',
-    marginTop: 4,
+    textAlign: 'center',
+    paddingHorizontal: 20,
   },
   card: {
     backgroundColor: '#fff',
     margin: 16,
     borderRadius: 16,
-    padding: 8,
+    padding: 16, 
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.08,
     shadowRadius: 8,
     elevation: 3,
   },
-  row: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    paddingVertical: 14,
-    paddingHorizontal: 12,
-    borderBottomWidth: 1,
-    borderBottomColor: '#F3F4F6',
-  },
-  rowLabel: {
-    fontSize: 14,
-    color: '#6B7280',
-    fontWeight: '500',
-  },
-  rowValue: {
-    fontSize: 14,
-    color: '#111827',
-    fontWeight: '600',
+  description: { 
+    fontSize: 16,
+    color: '#475569',
+    lineHeight: 24,
+    textAlign: 'center',
   },
   actions: {
     paddingHorizontal: 16,
+    marginTop: 10,
     marginBottom: 24,
-  },
-  btn: {
-    paddingVertical: 14,
-    borderRadius: 12,
-    alignItems: 'center',
-    marginBottom: 10,
-  },
-  btnPrimary: {
-    backgroundColor: '#4F46E5',
-  },
-  btnPrimaryText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '700',
   },
   btnSecondary: {
     backgroundColor: '#fff',
     borderWidth: 2,
     borderColor: '#4F46E5',
+    paddingVertical: 14,
+    borderRadius: 12,
+    alignItems: 'center',
+    marginBottom: 10,
   },
   btnSecondaryText: {
     color: '#4F46E5',
@@ -160,30 +135,15 @@ export const detailStyles = StyleSheet.create({
   },
 });
 
-export const editStyles = StyleSheet.create({
+export const editStyles = StyleSheet.create({ 
   container: {
     flex: 1,
     backgroundColor: '#F3F4F6',
   },
-  modeBanner: {
-    padding: 14,
-    alignItems: 'center',
-  },
-  editBanner: {
-    backgroundColor: '#FEF3C7',
-  },
-  viewBanner: {
-    backgroundColor: '#DBEAFE',
-  },
-  modeBannerText: {
-    fontSize: 14,
-    fontWeight: '700',
-    color: '#111827',
-  },
   card: {
     backgroundColor: '#fff',
     margin: 16,
-    padding: 20,
+    padding: 24,
     borderRadius: 16,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
@@ -191,44 +151,34 @@ export const editStyles = StyleSheet.create({
     shadowRadius: 8,
     elevation: 3,
   },
-  avatar: {
-    fontSize: 64,
+  title: { 
+    fontSize: 22,
+    fontWeight: 'bold',
     textAlign: 'center',
-    marginBottom: 16,
+    color: '#111827',
+    marginBottom: 5,
+  },
+  subtitle: {
+    fontSize: 14,
+    textAlign: 'center',
+    color: '#6B7280',
+    marginBottom: 25,
+  },
+  row: { 
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: '#F3F4F6',
   },
   label: {
-    fontSize: 13,
+    fontSize: 15,
     fontWeight: '600',
     color: '#6B7280',
-    marginTop: 12,
-    marginBottom: 6,
   },
-  input: {
-    borderWidth: 1,
-    borderColor: '#E5E7EB',
-    borderRadius: 10,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
+  value: {
     fontSize: 15,
+    fontWeight: 'bold',
     color: '#111827',
-    backgroundColor: '#fff',
-  },
-  inputDisabled: {
-    backgroundColor: '#F9FAFB',
-    color: '#6B7280',
-  },
-  saveBtn: {
-    backgroundColor: '#10B981',
-    paddingVertical: 14,
-    borderRadius: 12,
-    alignItems: 'center',
-    marginTop: 24,
-  },
-  saveBtnText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '700',
   },
 });
-
-

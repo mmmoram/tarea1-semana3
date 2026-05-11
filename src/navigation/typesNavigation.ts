@@ -1,7 +1,11 @@
-import { Student } from "../types";
+import { Product } from '../types';
 
-export type RootStackParamList = {
-    Home: undefined
-    Detail: {student : Student}
-    Edit: {student: Student; mode: 'view' | 'edit'}
+export type CatalogStackParamList = {
+  Home: undefined;
+  Detail: { item: Product };
+};
+
+export type RootTabParamList = {
+  CatalogTab: undefined;
+  About: undefined;
 };

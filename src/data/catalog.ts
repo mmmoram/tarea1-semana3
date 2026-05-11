@@ -1,7 +1,7 @@
 import { Product } from "../types";
 
  
-export const students: Product[] = [
+export const CATALOG_DATA: Product[] = [
   {
     id: '1',
     name: 'Smartphone X1', 

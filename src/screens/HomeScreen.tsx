@@ -1,34 +1,31 @@
-import React from "react";
-import { FlatList, Text, View } from "react-native";
-import { students } from "../data/catalog";
-import { homeStyles } from "../styles/appStyles";
-import { StudentCard } from "../components/StudentCard";
-import { StackScreenProps } from "@react-navigation/stack";
-import { RootStackParamList } from "../navigation/typesNavigation";
+import React from 'react';
+import { View, Text, FlatList, TouchableOpacity } from 'react-native';
+import { StackNavigationProp } from '@react-navigation/stack';
+import { CatalogStackParamList } from '../navigation/typesNavigation';
+import { CATALOG_DATA } from '../data/catalog';
+import { studentCardStyles, homeStyles } from '../styles/appStyles';
 
-// Navegación
-type PropsHome = StackScreenProps<RootStackParamList, "Home">;
+type Props = { navigation: StackNavigationProp<CatalogStackParamList, 'Home'> };
 
-export const HomeScreen = ({ navigation }: PropsHome) => {
-
-  
+export default function HomeScreen({ navigation }: Props) {
   return (
     <View style={homeStyles.container}>
-      <View style={homeStyles.header}>
-        <Text style={homeStyles.title}>Directorio</Text>
-        <Text style={homeStyles.subtitle}>
-          {students.length} estudiantes registrados
-        </Text>
-      </View>
-
       <FlatList
-        data={students}
+        data={CATALOG_DATA}
         keyExtractor={(item) => item.id}
-        contentContainerStyle={{ paddingBottom: 20 }}
         renderItem={({ item }) => (
-          <StudentCard student={item} onPress={() => navigation.navigate('Detail', {student : item})} />
+          <TouchableOpacity 
+            style={studentCardStyles.card} 
+            onPress={() => navigation.navigate('Detail', { item })}
+          >
+            <Text style={studentCardStyles.image}>{item.image}</Text>
+            <View style={studentCardStyles.info}>
+              <Text style={studentCardStyles.name}>{item.name}</Text>
+              <Text style={studentCardStyles.description} numberOfLines={1}>{item.description}</Text>
+            </View>
+          </TouchableOpacity>
         )}
       />
     </View>
   );
-};
+}
