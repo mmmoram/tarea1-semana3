@@ -1,6 +1,6 @@
 import React from "react";
 import { FlatList, Text, View } from "react-native";
-import { students } from "../data/students";
+import { students } from "../data/catalog";
 import { homeStyles } from "../styles/appStyles";
 import { StudentCard } from "../components/StudentCard";
 import { StackScreenProps } from "@react-navigation/stack";

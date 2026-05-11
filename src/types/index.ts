@@ -1,10 +1,7 @@
-export interface Student {
+export interface Product {
   id: string;
   name: string;
-  age: number;
-  career: string;
-  semester: number;
-  email: string;
-  avatar: string;
+  description: string;
+  image: string;
 }
 
